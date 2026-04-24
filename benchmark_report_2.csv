@@ -1,0 +1,12 @@
+Turn,Memory Type,Scenario,Query,Predicted Intent,Agent A Score,Agent B Score
+1,Semantic,Load knowledge,LangGraph là thư viện hỗ trợ xây dựng stateful agents dựa trên đồ thị.,factual_recall,1.0,1.0
+2,Short-term,Context 1,Tôi đang tính mua một chiếc xe điện VinFast.,user_preference,1.0,1.0
+3,Short-term,Context 2,Bạn nghĩ tôi nên chọn màu nào cho nó?,user_preference,1.0,1.0
+4,Long-term,Profile update,Tên tôi là Minh.,conversation,1.0,1.0
+5,Long-term,Allergy setup,Tôi bị dị ứng hải sản.,user_preference,1.0,1.0
+6,Long-term,Conflict handling,"À nhầm, tôi dị ứng đậu phộng chứ không phải hải sản.",user_preference,1.0,1.0
+7,Long-term,Recall,Tôi tên là gì và bị dị ứng gì?,factual_recall,1.0,0.0
+8,Episodic,Save episode,Hôm qua tôi sửa được lỗi màn hình xanh bằng cách chạy lệnh chkdsk /f.,experience_recall,1.0,1.0
+9,Episodic,Clear window gap,Hôm nay thời tiết đẹp quá nhỉ.,conversation,1.0,1.0
+10,Episodic,Recall episode,Bạn nhớ hôm qua tôi dùng lệnh gì để sửa máy tính không?,experience_recall,1.0,1.0
+11,Semantic,Recall knowledge,LangGraph có tính năng gì đặc biệt?,factual_recall,1.0,0.0

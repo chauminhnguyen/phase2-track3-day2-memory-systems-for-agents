@@ -1,0 +1,11 @@
+Turn,Query,Agent_A_Intent,Expected_Intent,Router_Correct,Fact_To_Check,Agent_A_Context_Score,Agent_B_Context_Score,Agent_A_Tokens,Agent_B_Tokens
+1,Hi! My name is Alex.,conversation,conversation,1,,1.0,1.0,21,16
+2,I really prefer dark mode on all my devices.,user_preference,user_preference,1,,1.0,1.0,72,44
+3,What is the capital of France?,factual_recall,factual_recall,1,Paris,0.0,0.0,185,65
+4,Do you remember what my name is?,conversation,experience_recall,0,Alex,1.0,0.0,789,71
+5,Can you remind me of my display theme preference?,user_preference,user_preference,1,dark,1.0,0.0,1347,74
+6,What is the largest planet in our solar system?,factual_recall,factual_recall,1,Jupiter,0.0,0.0,2853,82
+7,Who wrote Hamlet?,conversation,factual_recall,0,Shakespeare,0.0,0.0,21,75
+8,"A few turns ago, what was the European capital I asked about?",experience_recall,experience_recall,1,France,0.0,0.0,21,81
+9,I always use metric units for measurements.,user_preference,user_preference,1,,1.0,1.0,1521,79
+10,What units do I prefer to use?,user_preference,user_preference,1,metric,1.0,0.0,3077,85

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "fd124a78-c6ac-4cbf-a411-8197ab6e4fef",
+    "timestamp": "2026-04-24T04:27:31.379775",
+    "query": "A few turns ago, what was the European capital I asked about?",
+    "response": "Mock response based on context:\n[SYSTEM]\nYou are a helpful and intelligent AI assistant. Use the provided context to answer the user's query accurately.\n\nUser Query: A few turns ago, what was the European capital I asked about?",
+    "metadata": {
+      "intent": "experience_recall"
+    }
+  },
+  {
+    "id": "46fc9bae-02e8-4e7d-8ebf-b33954d3fde4",
+    "timestamp": "2026-04-24T05:15:05.699858",
+    "query": "Hôm qua tôi sửa được lỗi màn hình xanh bằng cách chạy lệnh chkdsk /f.",
+    "response": "Rất tuyệt khi bạn đã sửa được lỗi màn hình xanh bằng cách chạy lệnh chkdsk /f. Lệnh chkdsk là một công cụ kiểm tra và sửa chữa lỗi trên ổ đĩa, và khi bạn thêm cờ /f, nó sẽ tự động sửa các lỗi được phát hiện trong quá trình kiểm tra. Nếu bạn cần hỗ trợ với bất kỳ vấn đề công nghệ nào khác, hãy cho tôi biết để tôi có thể giúp bạn thêm.",
+    "metadata": {
+      "intent": "experience_recall"
+    }
+  },
+  {
+    "id": "fb843b5c-b6e9-420a-a01f-0e8beda29b3c",
+    "timestamp": "2026-04-24T05:15:10.598895",
+    "query": "Bạn nhớ hôm qua tôi dùng lệnh gì để sửa máy tính không?",
+    "response": "Hôm qua bạn đã sử dụng lệnh \"chkdsk /f\" để sửa lỗi màn hình xanh trên máy tính của mình. Lệnh chkdsk là một công cụ kiểm tra và sửa chữa lỗi trên ổ đĩa, và khi bạn thêm cờ /f, nó sẽ tự động sửa các lỗi được phát hiện trong quá trình kiểm tra. Nếu bạn cần hỗ trợ với bất kỳ vấn đề công nghệ nào khác, hãy cho tôi biết để tôi có thể giúp bạn thêm.",
+    "metadata": {
+      "intent": "experience_recall"
+    }
+  },
+  {
+    "id": "7ddff386-308d-4b20-a40c-091381c66299",
+    "timestamp": "2026-04-24T05:28:08.861333",
+    "query": "Hôm qua tôi sửa được lỗi màn hình xanh bằng cách chạy lệnh chkdsk /f.",
+    "response": "Rất tuyệt khi bạn đã sửa được lỗi màn hình xanh bằng cách chạy lệnh chkdsk /f. Lệnh chkdsk là một công cụ kiểm tra và sửa chữa lỗi trên ổ đĩa, và khi bạn thêm cờ /f, nó sẽ tự động sửa các lỗi được phát hiện trong quá trình kiểm tra. Nếu bạn cần hỗ trợ với bất kỳ vấn đề công nghệ nào khác, hãy cho tôi biết để tôi có thể giúp bạn thêm.",
+    "metadata": {
+      "intent": "experience_recall"
+    }
+  },
+  {
+    "id": "9376157d-b5c0-4852-b49f-9842dddd925f",
+    "timestamp": "2026-04-24T05:28:17.800318",
+    "query": "Bạn nhớ hôm qua tôi dùng lệnh gì để sửa máy tính không?",
+    "response": "Hôm qua bạn đã sử dụng lệnh \"chkdsk /f\" để sửa lỗi màn hình xanh trên máy tính của mình. Lệnh chkdsk là một công cụ kiểm tra và sửa chữa lỗi trên ổ đĩa, và khi bạn thêm cờ /f, nó sẽ tự động sửa các lỗi được phát hiện trong quá trình kiểm tra. Nếu bạn cần hỗ trợ với bất kỳ vấn đề công nghệ nào khác, hãy cho tôi biết để tôi có thể giúp bạn thêm.",
+    "metadata": {
+      "intent": "experience_recall"
+    }
+  }
+]
